@@ -1,0 +1,90 @@
+/* Full screen background video */
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Overlay container for the form and weather card */
+.overlay {
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: rgba(0,0,0,0.3); /* subtle dark overlay */
+}
+
+/* Form styles */
+.form-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  padding: 40px 30px;
+  max-width: 350px;
+  width: 100%;
+  color: #eee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  user-select: none;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.input-group {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 8px 0 0 8px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-group button {
+  padding: 10px 15px;
+  background-color: #6a28d9;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.input-group button:hover {
+  background-color: #520dc9;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 8px;
+  border: none;
+  background-color: #6a28d9;
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #520dc9;
+}
+
+.error-msg {
+  margin-top: 15px;
+  color: #ff6b6b;
+  font-weight: 600;
+}

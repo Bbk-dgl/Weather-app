@@ -1,0 +1,136 @@
+.weather-card {
+  width: 320px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 20px 15px 30px;
+  margin: 40px auto;
+  color: #eee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  user-select: none;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.weather-card h1 {
+  font-weight: 700;
+  margin: 0 0 15px;
+}
+
+.back-btn {
+  background-color: #6a28d9;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  font-size: 0.85rem;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #520dc9;
+}
+
+.city-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.city-name {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin: 0;
+  user-select: text;
+}
+
+.temp-toggle {
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.weather-icon {
+  width: 80px;
+  height: 80px;
+  margin: 10px 0 15px;
+}
+
+.temp {
+  font-size: 3rem;
+  font-weight: 600;
+  margin: 0 0 20px;
+  color: #f0f0f0;
+  user-select: text;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.info-item {
+  background: rgba(255, 255, 255, 0.25);
+  flex: 1;
+  border-radius: 10px;
+  padding: 10px 8px;
+  font-size: 0.85rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  color: #f1f1f1;
+  user-select: text;
+}
+
+.info-item p {
+  margin: 0 0 5px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.info-item span {
+  font-weight: 700;
+  color: #fff;
+}
+
+.bottom-info {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.bottom-info-item {
+  background-color: #1e1e1e88;
+  padding: 10px 18px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #0008;
+  font-size: 0.85rem;
+  color: #4db8ff;
+  user-select: text;
+  text-align: center;
+}
+
+.bottom-info-item p {
+  margin: 0 0 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #99d1ff;
+}
+
+.bottom-info-item span {
+  font-weight: 700;
+  color: #4db8ff;
+}
